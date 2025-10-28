@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Adelaja Jesuferanmi Daniel
 
-<!--
-**adex-daniel/adex-daniel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Mechatronics Engineering Student** at Achievers University, Ondo State, Nigeria  
+🔧 Passionate about **automation, robotics, and smart system design**  
+🌍 Building a legacy in engineering through innovation and hands-on experience
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+- Design and prototype **mechatronic systems**
+- Work with **Arduino, SolidWorks, AutoCAD, MATLAB**
+- Study **industrial automation** and embedded systems
+- Currently developing an **Automated Waste Disposal System** project
+
+---
+
+## 🧰 Tech Stack
+**Mechanical Design:** AutoCAD, SolidWorks, Autodesk Inventor  
+**Simulation & Control:** MATLAB, Simulink, Proteus  
+**Programming:** Arduino C/C++, Python (learning)  
+
+---
+
+## 📫 Connect With Me
+📧 **adelajajesuferanmi@gmail.com**  
+  09067756754
+
